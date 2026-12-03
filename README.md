@@ -35,5 +35,5 @@ See `docs/project-plan.md` section 4 for what each phase involves.
 
 ## License
 
-MIT, see `LICENSE`. This covers the code, docs, diagram and connector photos. It comes with no warranty.
+MIT, see `LICENSE`. No warranty.
 The Harley-Davidson service manual pages are not included and are not covered; they belong to Harley-Davidson.
