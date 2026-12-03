@@ -17,6 +17,8 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 | `docs/wiring-diagram.png` / `.svg` | Block diagram of everything being connected (SVG is the editable source) |
 | `docs/connector-20-pinout.png` / `.svg` | Pinout of the console connector [20] and speed sensor lead [65], with wire colors and what the new dash does with each |
 | `docs/dash-circuit-schematic.png` / `.svg` | What each wire connects to on the bike, grouped by job, and where the new unit fits |
+| `docs/stock-connector-20-pinout.png` / `.svg` | The same pinout for the stock bike: what the original console did with each wire |
+| `docs/stock-circuit-schematic.png` / `.svg` | The stock circuit: what the original console was wired to, with no new unit |
 | `photos/manual/` | Local only, not in the repo (copyrighted): photos of the 2002 Dyna service manual wiring diagrams, Appendix B |
 | `photos/connectors/` | Photos of the console connector on the bike |
 | `firmware/` | ESP32 sketches (empty so far) |

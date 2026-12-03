@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1120" width="1300" height="1120" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="1300" height="1120" fill="#ffffff"/>
+<text x="30" y="38" font-size="24" font-weight="bold" fill="#1a1a1a" text-anchor="start">Stock circuit: what the original console was wired to</text>
+<text x="30" y="62" font-size="14" font-weight="normal" fill="#555" text-anchor="start">Left = parts of the bike that stay in place. Middle = console connector [20], grouped by job. Right = the original console that was removed.</text>
+<rect x="720" y="96" width="550" height="904" rx="12" fill="#f7f4ee" stroke="#9a8a6a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="995.0" y="124" font-size="16" font-weight="bold" fill="#1a1a1a" text-anchor="middle">STOCK CONSOLE (removed)</text>
+<rect x="30" y="106" width="360" height="142" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="128" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start">Fuse panel and frame</text>
+<rect x="456" y="106" width="178" height="142" rx="6" fill="#eef0f3" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="545.0" y="100" font-size="11" font-weight="bold" fill="#666" text-anchor="middle">POWER</text>
+<text x="44" y="155" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">ACCY 15 A fuse</text>
+<polyline points="390,150 462,150" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="150" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="155" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">1</text>
+<rect x="510" y="143.5" width="24" height="13" rx="3" fill="#f5a623" stroke="#555" stroke-width="1"/>
+<rect x="522.0" y="143.5" width="12.0" height="13" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="542" y="155" font-size="12" font-weight="bold" fill="#333" text-anchor="start">O/W</text>
+<polyline points="634,150 720,150" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="155" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Speedometer [39] pin 12: accessory power</text>
+<text x="44" y="189" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Instrument feed (switched)</text>
+<polyline points="390,184 462,184" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="184" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="189" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">6</text>
+<rect x="510" y="177.5" width="24" height="13" rx="3" fill="#fb8c00" stroke="#555" stroke-width="1"/>
+<text x="542" y="189" font-size="12" font-weight="bold" fill="#333" text-anchor="start">O</text>
+<polyline points="634,184 720,184" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="189" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Tach power, neutral and oil lamp supply</text>
+<text x="44" y="223" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Frame ground</text>
+<polyline points="390,218 462,218" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="218" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="223" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">12</text>
+<rect x="510" y="211.5" width="24" height="13" rx="3" fill="#222222" stroke="#555" stroke-width="1"/>
+<text x="542" y="223" font-size="12" font-weight="bold" fill="#333" text-anchor="start">BK</text>
+<polyline points="634,218 720,218" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="223" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Ground: speedometer, tach, lamps</text>
+<rect x="30" y="284" width="360" height="176" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="306" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start">Turn signal / security module (TSSM)</text>
+<rect x="456" y="284" width="178" height="176" rx="6" fill="#eef0f3" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="545.0" y="278" font-size="11" font-weight="bold" fill="#666" text-anchor="middle">SPEED, TURN, SECURITY</text>
+<text x="44" y="333" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">TSSM pin 3: speed in</text>
+<polyline points="390,328 462,328" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-start="url(#ar)"/>
+<circle cx="484" cy="328" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="333" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">2</text>
+<rect x="510" y="321.5" width="24" height="13" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<rect x="522.0" y="321.5" width="12.0" height="13" rx="3" fill="#43a047" stroke="#555" stroke-width="1"/>
+<text x="542" y="333" font-size="12" font-weight="bold" fill="#333" text-anchor="start">W/GN</text>
+<polyline points="634,328 720,328" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-start="url(#ar)"/>
+<text x="738" y="333" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Speedometer pin 7: output speed</text>
+<text x="44" y="367" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">TSSM pin 6: right turn feed</text>
+<polyline points="390,362 462,362" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="362" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="367" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">3</text>
+<rect x="510" y="355.5" width="24" height="13" rx="3" fill="#8b5a2b" stroke="#555" stroke-width="1"/>
+<text x="542" y="367" font-size="12" font-weight="bold" fill="#333" text-anchor="start">BN</text>
+<polyline points="634,362 720,362" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="367" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Right indicator lamp [159]</text>
+<text x="44" y="401" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">TSSM pin 5: left turn feed</text>
+<polyline points="390,396 462,396" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="396" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="401" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">5</text>
+<rect x="510" y="389.5" width="24" height="13" rx="3" fill="#7e57c2" stroke="#555" stroke-width="1"/>
+<text x="542" y="401" font-size="12" font-weight="bold" fill="#333" text-anchor="start">V</text>
+<polyline points="634,396 720,396" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="401" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Left indicator lamp [155]</text>
+<text x="44" y="435" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">TSSM pin 4: security lamp</text>
+<polyline points="390,430 462,430" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="430" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="435" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">11</text>
+<rect x="510" y="423.5" width="24" height="13" rx="3" fill="#8b5a2b" stroke="#555" stroke-width="1"/>
+<rect x="522.0" y="423.5" width="12.0" height="13" rx="3" fill="#7e57c2" stroke="#555" stroke-width="1"/>
+<text x="542" y="435" font-size="12" font-weight="bold" fill="#333" text-anchor="start">BN/V</text>
+<polyline points="634,430 720,430" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="435" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Speedometer pin 2: security lamp</text>
+<rect x="30" y="496" width="360" height="142" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="518" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start">Headlamp, neutral switch, oil sender</text>
+<rect x="456" y="496" width="178" height="142" rx="6" fill="#eef0f3" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="545.0" y="490" font-size="11" font-weight="bold" fill="#666" text-anchor="middle">LIGHTS AND SWITCHES</text>
+<text x="44" y="545" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Headlamp high beam</text>
+<polyline points="390,540 462,540" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="540" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="545" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">4</text>
+<rect x="510" y="533.5" width="24" height="13" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="542" y="545" font-size="12" font-weight="bold" fill="#333" text-anchor="start">W</text>
+<polyline points="634,540 720,540" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="545" font-size="14" font-weight="normal" fill="#222" text-anchor="start">High beam lamp [156]</text>
+<text x="44" y="579" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Neutral switch [131]</text>
+<polyline points="390,574 462,574" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="574" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="579" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">8</text>
+<rect x="510" y="567.5" width="24" height="13" rx="3" fill="#d2b48c" stroke="#555" stroke-width="1"/>
+<text x="542" y="579" font-size="12" font-weight="bold" fill="#333" text-anchor="start">TN</text>
+<polyline points="634,574 720,574" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="579" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Neutral lamp [157]</text>
+<text x="44" y="613" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Oil pressure sender [120]</text>
+<polyline points="390,608 462,608" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="608" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="613" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">9</text>
+<rect x="510" y="601.5" width="24" height="13" rx="3" fill="#7cb342" stroke="#555" stroke-width="1"/>
+<rect x="522.0" y="601.5" width="12.0" height="13" rx="3" fill="#fdd835" stroke="#555" stroke-width="1"/>
+<text x="542" y="613" font-size="12" font-weight="bold" fill="#333" text-anchor="start">GN/Y</text>
+<polyline points="634,608 720,608" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="613" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Oil lamp [158]</text>
+<rect x="30" y="674" width="360" height="108" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="696" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start">Ignition module</text>
+<rect x="456" y="674" width="178" height="108" rx="6" fill="#eef0f3" stroke="#8a8f98" stroke-width="1.2"/>
+<text x="545.0" y="668" font-size="11" font-weight="bold" fill="#666" text-anchor="middle">ENGINE</text>
+<text x="44" y="723" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Tach signal</text>
+<polyline points="390,718 462,718" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="718" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="723" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">7</text>
+<rect x="510" y="711.5" width="24" height="13" rx="3" fill="#f78fb3" stroke="#555" stroke-width="1"/>
+<text x="542" y="723" font-size="12" font-weight="bold" fill="#333" text-anchor="start">PK</text>
+<polyline points="634,718 720,718" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="723" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Tachometer [108] signal input</text>
+<text x="44" y="757" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Check engine lamp</text>
+<polyline points="390,752 462,752" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484" cy="752" r="12" fill="#ffffff" stroke="#333" stroke-width="1.6"/>
+<text x="484" y="757" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle">10</text>
+<rect x="510" y="745.5" width="24" height="13" rx="3" fill="#222222" stroke="#555" stroke-width="1"/>
+<rect x="522.0" y="745.5" width="12.0" height="13" rx="3" fill="#fdd835" stroke="#555" stroke-width="1"/>
+<text x="542" y="757" font-size="12" font-weight="bold" fill="#333" text-anchor="start">BK/Y</text>
+<polyline points="634,752 720,752" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="757" font-size="14" font-weight="normal" fill="#222" text-anchor="start">Speedometer pin 4: check engine lamp</text>
+<rect x="30" y="836" width="360" height="150" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="858" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="start">Speed sensor [65] on the transmission</text>
+<text x="44" y="876" font-size="12" font-weight="normal" fill="#666" text-anchor="start">part 74420-94, separate 3-wire lead</text>
+<rect x="44" y="899.5" width="24" height="13" rx="3" fill="#d32f2f" stroke="#555" stroke-width="1"/>
+<text x="76" y="911" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Red: +12 V supply</text>
+<polyline points="390,906 720,906" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-start="url(#ar)"/>
+<text x="738" y="911" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">Speedometer pin 11: supplies +12 V</text>
+<rect x="44" y="931.5" width="24" height="13" rx="3" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="76" y="943" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">White: Speed pulses</text>
+<polyline points="390,938 720,938" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="738" y="943" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">Speedometer pin 9: speed signal in</text>
+<rect x="44" y="963.5" width="24" height="13" rx="3" fill="#222222" stroke="#555" stroke-width="1"/>
+<text x="76" y="975" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start">Black: Ground</text>
+<polyline points="390,970 720,970" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="738" y="975" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="start">Speedometer pin 10: sensor ground</text>
+<text x="30" y="822" font-size="12" font-weight="normal" fill="#666" text-anchor="start">These three wires go to the speedometer, not through connector [20].</text>
+<text x="30" y="1076" font-size="12" font-weight="normal" fill="#555" text-anchor="start">Arrows show signal direction. The trip / function switch [154] wires to speedometer pins 1 and 6 and does not use connector [20].</text>
+<text x="30" y="1094" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Redrawn as an original diagram from the connections in the 2002 Dyna Service Manual, Appendix B, sheet 19010-01 (horn/instruments, ignition, security, lighting).</text>
+<text x="30" y="1112" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Not a copy of the manual pages. Pins 6 to 11 are still to be verified on the bike with a meter.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplOGI5MGYxNy04ZjdhLTQ0YzYtYjQ3ZS0xYjkxNDA4OGI5MWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLHzZMMbI7KOZK1SRrD2xggAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYWZiMjM0Ny1iNWQzLTQ3YWQtYTU2ZC03OGFkYWRmZDEwZjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoOvrRZ/5ZBc9L88I2uG4D5AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggZUekOxwgkIpUWtdy44hY4yJQziM1jBRbUCRrpU4bISkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMvciH35kSptPOnUUCYD0MsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYII1DaL3eg6TygxXIPu3kKX4g0zHwiqLG3E4CE2gyK6uMZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUArZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU4YjkwZjE3LThmN2EtNDRjNi1iNDdlLTFiOTE0MDg4YjkxYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJmNTQzOTgyLTQwNmYtNGJhZC05YTdlLTUxMzhkNGMzNTYzZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCBlR6Q7HCCQilRa13LjiFjjIlDOIzWMFFtQJGulThshKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggaTb8GUeXNjzaHPpj4oYicM/m6ktFUHdjAJxDGd6YNQmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggW2iDUjfScOf9NXIbs1/CY1JvWeOuPQH6JhGR18q6WgV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFSafohvSjMhNbjW3kSezvhu6dXACThBol39gJXTAeBW3Fwy4raUZflvXMMp0LFUXPxnUvp2yOkCuLHfoEAemAA=</c2pa:manifest></metadata></svg>
