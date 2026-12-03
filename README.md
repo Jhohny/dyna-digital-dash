@@ -1,5 +1,9 @@
 # 2002 Dyna FXD Digital Dash
 
+> **Work in progress, unverified.** Pinouts and circuits here come from a service manual and are not yet
+> confirmed on a real bike. This is automotive wiring: check everything with a meter, disconnect the battery
+> when splicing, and use it at your own risk.
+
 ESP32 board that replaces the stock speedometer on a 2002 Harley-Davidson Dyna FXD (Twin Cam 88).
 It reads the original harness signals and streams speed, RPM, odometer, trip, indicators and
 check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
@@ -28,3 +32,8 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 - [ ] Phase 8: backup warning LED
 
 See `docs/project-plan.md` section 4 for what each phase involves.
+
+## License
+
+MIT, see `LICENSE`. This covers the code, docs, diagram and connector photos. It comes with no warranty.
+The Harley-Davidson service manual pages are not included and are not covered; they belong to Harley-Davidson.
