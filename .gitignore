@@ -1,0 +1,8 @@
+.DS_Store
+.pio/
+build/
+*.bin
+*.elf
+
+# Copyrighted service manual photos: keep locally only
+photos/manual/

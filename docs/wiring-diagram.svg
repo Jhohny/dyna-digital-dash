@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 720" width="1320" height="720" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="1320" height="720" fill="#ffffff"/>
+<text x="30" y="34" font-size="22" font-weight="bold" fill="#1a1a1a" text-anchor="start" >Digital dash: everything we are connecting</text>
+<text x="30" y="56" font-size="14" font-weight="normal" fill="#555" text-anchor="start" >Left = wires the bike already has. Dashed box = the one new unit. Right = your phone.</text>
+<rect x="30" y="70" width="300" height="120" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5" />
+<text x="44" y="94" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start" >Speed sensor [65] (3 wires)</text>
+<rect x="44" y="112" width="16" height="12" rx="2" fill="#d32f2f" stroke="#555" stroke-width="1"/>
+<text x="68" y="122" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >+12 V power (fed from fused 12 V)</text>
+<rect x="44" y="138" width="16" height="12" rx="2" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="68" y="148" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >Speed pulses</text>
+<rect x="44" y="164" width="16" height="12" rx="2" fill="#222" stroke="#555" stroke-width="1"/>
+<text x="68" y="174" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >Ground</text>
+<rect x="30" y="220" width="300" height="400" rx="8" fill="#f6f6f3" stroke="#555" stroke-width="1.5" />
+<text x="44" y="244" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="start" >Console connector [20] (12 pins)</text>
+<rect x="36" y="258" width="288" height="222" rx="4" fill="#e3eefc" stroke="#9db8e0" stroke-width="1" />
+<rect x="44" y="266" width="16" height="12" rx="2" fill="#f78fb3" stroke="#555" stroke-width="1"/>
+<text x="66" y="276" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >7  Tach pulses (12 V)</text>
+<rect x="44" y="290" width="16" height="12" rx="2" fill="#222" stroke="#555" stroke-width="1"/>
+<rect x="52" y="290" width="8" height="12" fill="#fdd835" stroke="#555" stroke-width="1"/>
+<text x="66" y="300" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >10  Check engine</text>
+<rect x="44" y="314" width="16" height="12" rx="2" fill="#8b5a2b" stroke="#555" stroke-width="1"/>
+<text x="66" y="324" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >3  Right turn (12 V)</text>
+<rect x="44" y="338" width="16" height="12" rx="2" fill="#7e57c2" stroke="#555" stroke-width="1"/>
+<text x="66" y="348" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >5  Left turn (12 V)</text>
+<rect x="44" y="362" width="16" height="12" rx="2" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="66" y="372" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >4  High beam (12 V)</text>
+<rect x="44" y="386" width="16" height="12" rx="2" fill="#d2b48c" stroke="#555" stroke-width="1"/>
+<text x="66" y="396" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >8  Neutral (grounded)</text>
+<rect x="44" y="410" width="16" height="12" rx="2" fill="#7cb342" stroke="#555" stroke-width="1"/>
+<rect x="52" y="410" width="8" height="12" fill="#fdd835" stroke="#555" stroke-width="1"/>
+<text x="66" y="420" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >9  Oil (grounded)</text>
+<rect x="44" y="434" width="16" height="12" rx="2" fill="#fb8c00" stroke="#555" stroke-width="1"/>
+<text x="66" y="444" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >6  +12 V for neutral/oil</text>
+<rect x="44" y="458" width="16" height="12" rx="2" fill="#8b5a2b" stroke="#555" stroke-width="1"/>
+<rect x="52" y="458" width="8" height="12" fill="#7e57c2" stroke="#555" stroke-width="1"/>
+<text x="66" y="468" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >11  Security (optional)</text>
+<text x="318" y="276" font-size="11" font-weight="bold" fill="#4a6fa5" text-anchor="end" >SIGNALS IN</text>
+<rect x="36" y="498" width="288" height="32" rx="4" fill="#e2f3e4" stroke="#9bc9a1" stroke-width="1" />
+<rect x="44" y="510" width="16" height="12" rx="2" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<rect x="52" y="510" width="8" height="12" fill="#43a047" stroke="#555" stroke-width="1"/>
+<text x="66" y="520" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >2  Speed OUT (from ESP32)</text>
+<text x="318" y="508" font-size="11" font-weight="bold" fill="#3d7a46" text-anchor="end" >OUT</text>
+<rect x="36" y="550" width="288" height="58" rx="4" fill="#fdf0d5" stroke="#e0c27a" stroke-width="1" />
+<rect x="44" y="562" width="16" height="12" rx="2" fill="#f5a623" stroke="#555" stroke-width="1"/>
+<rect x="52" y="562" width="8" height="12" fill="#ffffff" stroke="#555" stroke-width="1"/>
+<text x="66" y="572" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >1  Switched +12 V</text>
+<rect x="44" y="588" width="16" height="12" rx="2" fill="#222" stroke="#555" stroke-width="1"/>
+<text x="66" y="598" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="start" >12  Ground</text>
+<text x="318" y="566" font-size="11" font-weight="bold" fill="#a07a1a" text-anchor="end" >POWER</text>
+<rect x="385" y="210" width="760" height="420" rx="12" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="399" y="232" font-size="13" font-weight="bold" fill="#555" text-anchor="start" >THE NEW UNIT (one waterproof enclosure)</text>
+<rect x="400" y="250" width="400" height="200" rx="8" fill="#eef4ff" stroke="#5b7fb8" stroke-width="1.5" />
+<text x="600" y="278" font-size="15" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >INPUT CONDITIONING</text>
+<text x="600" y="300" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >turns 12 V signals into safe 3.3 V logic (9 channels)</text>
+<text x="600" y="336" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >Option A:  3 × 4-channel opto boards (easiest)</text>
+<text x="600" y="358" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" >≈ 3 boards of about 6 × 5 cm</text>
+<text x="600" y="392" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >Option B:  one perfboard, 2 resistors + zener per channel</text>
+<text x="600" y="414" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" >smallest: the ESP32 sits on the same 7 × 9 cm board</text>
+<rect x="420" y="480" width="200" height="60" rx="8" fill="#eaf5ec" stroke="#5d9a68" stroke-width="1.5" />
+<text x="520" y="506" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >NPN transistor</text>
+<text x="520" y="526" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" >drives the speed output</text>
+<rect x="400" y="550" width="90" height="60" rx="8" fill="#fff6e0" stroke="#c9a23a" stroke-width="1.5" />
+<text x="445" y="577" font-size="14" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >1 A fuse</text>
+<rect x="510" y="550" width="130" height="60" rx="8" fill="#fff6e0" stroke="#c9a23a" stroke-width="1.5" />
+<text x="575" y="573" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >TVS P6KE16A</text>
+<text x="575" y="592" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >+ 470–1000 µF cap</text>
+<rect x="660" y="550" width="160" height="60" rx="8" fill="#fff6e0" stroke="#c9a23a" stroke-width="1.5" />
+<text x="740" y="573" font-size="13" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >12 → 5 V converter</text>
+<text x="740" y="592" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >8–22 V in · 2 USB out</text>
+<rect x="920" y="250" width="210" height="360" rx="8" fill="#e9eef5" stroke="#3a4a63" stroke-width="2" />
+<text x="1025" y="282" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >ESP32</text>
+<text x="1025" y="306" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" >3-pack board, 55 × 28 mm</text>
+<text x="1025" y="350" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >9 inputs (3.3 V)</text>
+<text x="1025" y="378" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >1 output (speed)</text>
+<text x="1025" y="406" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >Bluetooth LE radio</text>
+<text x="1025" y="434" font-size="14" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >no screen</text>
+<rect x="1205" y="330" width="100" height="100" rx="8" fill="#f2e9fa" stroke="#7e57c2" stroke-width="2" />
+<text x="1255" y="370" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >Phone</text>
+<text x="1255" y="392" font-size="13" font-weight="normal" fill="#1a1a1a" text-anchor="middle" >is the dash</text>
+<text x="1255" y="412" font-size="12" font-weight="normal" fill="#555" text-anchor="middle" >(BLE app)</text>
+<polyline points="330,369 400,369" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="330,148 365,148 365,369" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="365" cy="369" r="4" fill="#333"/>
+<polyline points="330,580 400,580" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="490,580 510,580" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="640,580 660,580" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="820,580 920,580" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="870" y="570" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >5 V</text>
+<polyline points="800,369 920,369" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="860" y="357" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >9 × 3.3 V</text>
+<polyline points="920,510 620,510" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="420,510 330,514" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<polyline points="1130,380 1205,380" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<text x="1167" y="366" font-size="11" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >BLE</text>
+<polyline points="740,610 740,670 1255,670 1255,430" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<text x="990" y="662" font-size="12" font-weight="bold" fill="#1a1a1a" text-anchor="middle" >2nd USB port charges the phone</text>
+<text x="30" y="700" font-size="12" font-weight="normal" fill="#555" text-anchor="start" >All grounds are tied together (connector pin 12 = bike frame ground).</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5Y2NmYzU3Ny04MzEyLTQ5ZGUtOGI0ZS0zMmE5MDhkNmY2M2YAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJQ30o79UX0K4B1SSBvu50YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3ZGIwOThkNy0wMmI4LTRiNjAtYjY4Zi0wNmNhNDQ2ZGExZjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoICih8ZNOB49sMtUS495mlgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+IwKHH2PMugiBFKVfO52cBZaTuefM4QGSuPlIw7QDEykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPoqbGIvLnA5s1eNg+/w9dsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOE3degQxQjswKeh9jT/Mn0vvWbZPOEwzQOAzn6jptfPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSyTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjljY2ZjNTc3LTgzMTItNDlkZS04YjRlLTMyYTkwOGQ2ZjYzZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdiZmE3ZDQxLTkwOGItNGUwOC04ODFjLTA3ZGE1MzUzMmQ3NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD4jAocfY8y6CIEUpV87nZwFlpO558zhAZK4+UjDtAMTKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggcOOG84s/gPT/hm8jgG3I+tZ/ywsopCtYgKh31sHMPYiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTzWi7LzYM3p18EXlMIzcYgtmHRjyOD15MDZrO6S7j2V0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFtNjLaGFXjfTCOuRjAwMd+zFRjDL9fssP2oKGORlXOZgblbOYe7snxuwbMT77PRdZ4ze8T3TnhvKBMcfEOWg/0=</c2pa:manifest></metadata></svg>
