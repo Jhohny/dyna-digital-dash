@@ -68,7 +68,7 @@ struct TachGauge: View {
                 // rpm number (small, under the hub)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(live ? String(format: "%.0f", rpm) : "--")
-                        .font(.system(size: r * 0.14, weight: .bold, design: .rounded))
+                        .font(.system(size: r * 0.14, weight: .bold))
                         .monospacedDigit()
                         .foregroundColor(live ? zoneColor(rpm) : .gray)
                     Text("RPM")
@@ -80,7 +80,7 @@ struct TachGauge: View {
 
                 // speed (the main number): centered on the gauge axis; the unit hangs off its right edge
                 Text(speedText)
-                    .font(.system(size: r * 0.62, weight: .bold, design: .rounded))
+                    .font(.system(size: r * 0.62, weight: .heavy))
                     .monospacedDigit()
                     .minimumScaleFactor(0.5)
                     .lineLimit(1)
@@ -146,7 +146,7 @@ struct TachGauge: View {
                 .stroke(Color.white.opacity(0.5), lineWidth: 2)
 
                 Text("\(i)")
-                    .font(.system(size: r * 0.11, weight: .bold, design: .rounded))
+                    .font(.system(size: r * 0.11, weight: .bold))
                     .foregroundColor(zoneColor(Double(i) * 1000))
                     .position(point(c, r * 0.72, a))
             }

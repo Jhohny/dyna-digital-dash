@@ -134,7 +134,7 @@ struct DashView: View {
         case .symbol(let name):
             Image(systemName: name).font(.system(size: 22, weight: .bold))
         case .letter(let text):
-            Text(text).font(.system(size: 22, weight: .bold, design: .rounded))
+            Text(text).font(.system(size: 22, weight: .bold))
         }
     }
 
@@ -142,7 +142,7 @@ struct DashView: View {
         VStack(spacing: 2) {
             Text(label).font(.caption).foregroundColor(.gray)
             Text(value.map { String(format: fmt, $0) } ?? "--")
-                .font(.system(size: 38, weight: .bold, design: .rounded)).monospacedDigit()
+                .font(.system(size: 38, weight: .bold)).monospacedDigit()
             Text(unit).font(.caption2).foregroundColor(.gray)
         }
         .frame(maxWidth: .infinity)
