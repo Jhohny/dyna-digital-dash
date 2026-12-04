@@ -78,20 +78,22 @@ struct TachGauge: View {
                 .opacity(on ? 1 : 0.3)
                 .position(x: c.x, y: c.y + r * 0.26)
 
-                // speed (the main number)
-                HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Text(speedText)
-                        .font(.system(size: r * 0.62, weight: .bold, design: .rounded))
-                        .monospacedDigit()
-                        .minimumScaleFactor(0.5)
-                        .lineLimit(1)
-                        .foregroundColor(daylight ? Color.white : amber)
-                    Text(speedUnit.uppercased())
-                        .font(.system(size: r * 0.10, weight: .semibold))
-                        .foregroundColor(.gray)
-                }
-                .frame(width: r * 1.7)
-                .position(x: c.x, y: c.y + r * 0.72)
+                // speed (the main number): centered on the gauge axis; the unit hangs off its right edge
+                Text(speedText)
+                    .font(.system(size: r * 0.62, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                    .minimumScaleFactor(0.5)
+                    .lineLimit(1)
+                    .foregroundColor(daylight ? Color.white : amber)
+                    .overlay(alignment: .bottomTrailing) {
+                        Text(speedUnit.uppercased())
+                            .font(.system(size: r * 0.10, weight: .semibold))
+                            .foregroundColor(.gray)
+                            .fixedSize()
+                            .alignmentGuide(.trailing) { d in d[.leading] - 6 }
+                            .offset(y: -r * 0.10)
+                    }
+                    .position(x: c.x, y: c.y + r * 0.72)
             }
         }
     }
