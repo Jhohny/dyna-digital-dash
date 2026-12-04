@@ -8,6 +8,17 @@ ESP32 board that replaces the stock speedometer on a 2002 Harley-Davidson Dyna F
 It reads the original harness signals and streams speed, RPM, odometer, trip, indicators and
 check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 
+## Screenshots
+
+The iPhone app running with simulated data: idle in neutral, left turn, redline, high beam.
+
+<p>
+  <img src="docs/screenshots/01-idle-neutral.png" width="23%" alt="Idle in neutral">
+  <img src="docs/screenshots/02-left-turn.png" width="23%" alt="Left turn indicator">
+  <img src="docs/screenshots/03-redline.png" width="23%" alt="Redline, red needle">
+  <img src="docs/screenshots/04-high-beam.png" width="23%" alt="High beam indicator">
+</p>
+
 ## Layout
 
 | Path | What is in it |
@@ -20,8 +31,7 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 | `docs/dash-circuit-schematic.png` / `.svg` | What each wire connects to on the bike, grouped by job, and where the new unit fits |
 | `docs/stock-connector-20-pinout.png` / `.svg` | The same pinout for the stock bike: what the original console did with each wire |
 | `docs/stock-circuit-schematic.png` / `.svg` | The stock circuit: what the original console was wired to, with no new unit |
-| `docs/dash-ui-v1-preview.png` / `.svg` | First dash screen design (speed, rpm bar, indicators) |
-| `docs/dash-ui-v2-preview.png` / `.svg` | Current dash screen design: round tach, icon indicators, settings drawer, night and daylight looks (mockup) |
+| `docs/screenshots/` | Screenshots of the iPhone app (simulated ride data) |
 | `photos/connectors/` | Photos of the console connector on the bike |
 | `firmware/` | ESP32 PlatformIO project: reads the bike signals, keeps odometer and trip, streams data over BLE (demo mode included). See `firmware/README.md` |
 | `ios/` | SwiftUI iPhone app (proof of concept): connects over BLE, shows the dash, logs rides to CSV. See `ios/README.md` |
