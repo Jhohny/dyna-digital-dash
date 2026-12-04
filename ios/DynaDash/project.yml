@@ -1,0 +1,40 @@
+# XcodeGen spec. Generate the Xcode project with:
+#   brew install xcodegen
+#   cd ios/DynaDash && xcodegen generate && open DynaDash.xcodeproj
+# Then in Xcode: target DynaDash > Signing & Capabilities > Team = your Apple ID
+# (Personal Team) and change the bundle identifier if Xcode says it is taken.
+name: DynaDash
+options:
+  bundleIdPrefix: com.jhohny
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  DynaDash:
+    type: application
+    platform: iOS
+    sources:
+      - DynaDash
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jhohny.dynadash
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+    info:
+      path: DynaDash/Info.plist
+      properties:
+        CFBundleDisplayName: DynaDash
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSBluetoothAlwaysUsageDescription: Connects to the DynaDash ESP32 on the bike to show speed, rpm and indicators.
+        NSLocationWhenInUseUsageDescription: Adds GPS position and speed to the ride log, to calibrate the bike's speed sensor.
+        UIBackgroundModes:
+          - bluetooth-central
+          - location
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
