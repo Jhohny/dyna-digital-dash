@@ -127,7 +127,7 @@ static void demoSample(float &speedKmh, float &rpm, uint8_t &flags) {
   else if (t < 80) speedKmh = 80.0f * (80.0f - t) / 20.0f;
   else             speedKmh = 0;
 
-  rpm = speedKmh < 1 ? 900 : 1300 + speedKmh * 42.0f;
+  rpm = speedKmh < 1 ? 900 : 1300 + speedKmh * 50.0f;
 
   flags = F_DEMO;
   if (speedKmh < 1) flags |= F_NEUTRAL;

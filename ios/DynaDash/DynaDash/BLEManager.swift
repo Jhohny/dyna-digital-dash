@@ -74,7 +74,7 @@ final class BLEManager: NSObject, ObservableObject {
         var p = Telemetry()
         p.demo = true
         p.speedKmh = speed
-        p.rpm = Int(speed < 1 ? 900 : 1300 + speed * 42)
+        p.rpm = Int(speed < 1 ? 900 : 1300 + speed * 50)
         p.neutral = speed < 1
         p.left = t.truncatingRemainder(dividingBy: 20) > 14 && t.truncatingRemainder(dividingBy: 1) < 0.5
         p.right = t.truncatingRemainder(dividingBy: 40) > 30 && t.truncatingRemainder(dividingBy: 1) < 0.5
