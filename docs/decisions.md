@@ -29,6 +29,7 @@
 - Check whether the bike side of [20] and [65] holds pins or sockets before ordering Deutsch housings.
 - Measure speed sensor pulses per wheel revolution (phase 2).
 - Verify tach pulses per engine revolution (phase 3).
-- Confirm check engine lamp polarity with a meter.
+- Confirm check engine lamp polarity with a meter. A Buell manual of the same period says the ECM grounds the lamp through the BK/Y wire; if the Dyna is the same, pin 10 needs a pull-up input like neutral and oil, not the 12 V divider.
+- Fault codes: confirm in the 2002 service manual how to read them from the check engine lamp flashes (data link connector [91] jumper terminals, timing) and get the code table.
 - Decide on GPS from the start or later.
 - Three loose wires seen at the console (white, black, orange) were never conclusively identified; trace them before wiring anything.

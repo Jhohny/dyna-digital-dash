@@ -154,11 +154,21 @@ Solid contacts are the ones Harley uses and need the 4-indent crimper. Stamped c
 1. Add a small weatherproof LED on the bars, driven from an ESP32 pin, that lights for check engine even when no phone is connected.
 2. Optionally blink it to show Bluetooth status, and use a second colour for low oil pressure.
 
+### Phase 9 — Fault codes from the check engine flashes (later)
+
+The bike is carbureted, so there is no fuel-injection computer, but the ignition control module still sets the check engine lamp and stores codes. On 2000 to 2003 big twins the codes are reported by flashing the lamp when a jumper is placed across the data link connector \[91\] with the key on (procedure from an owner forum post; confirm the exact terminals and timing in the 2002 service manual before trying it).
+
+1. Measure the flash pattern on \[20\] pin 10 with the jumper installed, and write down the timing.
+2. Decode the flashes in the firmware and send the code to the app.
+3. Add the code table from the service manual (not yet checked for this bike).
+
+Procedure for use: engine off, jumper in, key on, read the code in the app, then key off and remove the jumper before riding. The jumper stays manual; closing it from the ESP32 is deliberately not planned.
+
 ## 5. Safety and Gotchas
 
 - The bike's electrical system can spike well above 12 V; never feed any harness wire directly to an ESP32 pin.
 - Always wire ground first and disconnect the battery when splicing.
-- With the stock speedometer removed, the check engine lamp only shows on the phone, so there is no warning when the phone is not connected; diagnostic codes can still be read through the data link connector \[91\].
+- With the stock speedometer removed, the check engine lamp only shows on the phone, so there is no warning when the phone is not connected; fault codes can be read by flashing the lamp with a jumper on the data link connector \[91\] (see Phase 9). Never ride with the jumper installed.
 - The TSSM uses the speed signal on \[20\] pin 2 for turn signal cancelling; without it the signals will not self-cancel.
 - Keep the stock \[20\] and \[65\] connectors intact by using mating plugs so the bike can be returned to original.
 - Confirm the check engine lamp polarity (switched to ground vs switched to 12 V) with a meter before wiring the input.

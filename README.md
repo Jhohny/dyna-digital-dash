@@ -47,6 +47,7 @@ The iPhone app running with simulated data: idle in neutral, left turn, redline,
 - [ ] Phase 6: Bluetooth and phone app
 - [ ] Phase 7: enclosure and mounting
 - [ ] Phase 8: backup warning LED
+- [ ] Phase 9: fault codes from the check engine flashes (manual jumper)
 
 See `docs/project-plan.md` section 4 for what each phase involves.
 
