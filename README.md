@@ -20,6 +20,8 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 | `docs/dash-circuit-schematic.png` / `.svg` | What each wire connects to on the bike, grouped by job, and where the new unit fits |
 | `docs/stock-connector-20-pinout.png` / `.svg` | The same pinout for the stock bike: what the original console did with each wire |
 | `docs/stock-circuit-schematic.png` / `.svg` | The stock circuit: what the original console was wired to, with no new unit |
+| `docs/dash-ui-v1-preview.png` / `.svg` | First dash screen design (speed, rpm bar, indicators) |
+| `docs/dash-ui-v2-preview.png` / `.svg` | Current dash screen design: round tach, icon indicators, settings drawer, night and daylight looks (mockup) |
 | `photos/connectors/` | Photos of the console connector on the bike |
 | `firmware/` | ESP32 PlatformIO project: reads the bike signals, keeps odometer and trip, streams data over BLE (demo mode included). See `firmware/README.md` |
 | `ios/` | SwiftUI iPhone app (proof of concept): connects over BLE, shows the dash, logs rides to CSV. See `ios/README.md` |

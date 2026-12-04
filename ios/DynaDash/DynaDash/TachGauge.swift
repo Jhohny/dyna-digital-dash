@@ -9,6 +9,7 @@ struct TachGauge: View {
     let speedUnit: String
     let rpmWarn: Double
     let rpmRedline: Double
+    var daylight: Bool = false   // white speed, bigger dots, brighter unlit dots
 
     private let maxRPM = 7000.0
     private let startAngle = 150.0   // degrees, clockwise from 3 o'clock: 150 = about 8 o'clock
@@ -49,11 +50,12 @@ struct TachGauge: View {
             let needleColor = live ? zoneColor(rpm) : Color.gray
 
             ZStack {
+                track(c: c, r: r)
                 dots(c: c, r: r, current: current, on: on)
                 ticksAndLabels(c: c, r: r)
 
                 NeedleShape(angle: angle(for: current), length: 0.80)
-                    .stroke(needleColor, style: StrokeStyle(lineWidth: max(4, r * 0.035), lineCap: .round))
+                    .stroke(needleColor, style: StrokeStyle(lineWidth: max(4, r * (daylight ? 0.042 : 0.035)), lineCap: .round))
                     .opacity(on ? 1 : 0.3)
                     .animation(.linear(duration: 0.12), value: current)
 
@@ -83,7 +85,7 @@ struct TachGauge: View {
                         .monospacedDigit()
                         .minimumScaleFactor(0.5)
                         .lineLimit(1)
-                        .foregroundColor(amber)
+                        .foregroundColor(daylight ? Color.white : amber)
                     Text(speedUnit.uppercased())
                         .font(.system(size: r * 0.10, weight: .semibold))
                         .foregroundColor(.gray)
@@ -92,6 +94,20 @@ struct TachGauge: View {
                 .position(x: c.x, y: c.y + r * 0.72)
             }
         }
+    }
+
+    /// Faint band behind the dots so the scale stays readable when the dots are dark.
+    private func track(c: CGPoint, r: CGFloat) -> some View {
+        Path { p in
+            p.move(to: point(c, r * 0.88, startAngle))
+            var deg = startAngle
+            while deg <= startAngle + sweep {
+                p.addLine(to: point(c, r * 0.88, deg))
+                deg += 2
+            }
+        }
+        .stroke(Color.white.opacity(daylight ? 0.10 : 0.05),
+                style: StrokeStyle(lineWidth: r * 0.07, lineCap: .round, lineJoin: .round))
     }
 
     private func dots(c: CGPoint, r: CGFloat, current: Double, on: Bool) -> some View {
@@ -107,8 +123,8 @@ struct TachGauge: View {
         let major = v.truncatingRemainder(dividingBy: 1000) == 0
         let lit = live && v <= current
         let blinkOff = lit && v >= rpmRedline && !on
-        let opacity: Double = !lit ? 0.22 : (blinkOff ? 0.25 : 1)
-        let size = r * (major ? 0.055 : 0.04)
+        let opacity: Double = !lit ? (daylight ? 0.40 : 0.22) : (blinkOff ? 0.25 : 1)
+        let size = r * (major ? 0.055 : 0.04) * (daylight ? 1.35 : 1.0)
         return Circle()
             .fill(zoneColor(v))
             .opacity(opacity)
