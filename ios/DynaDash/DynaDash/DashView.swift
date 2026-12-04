@@ -10,9 +10,8 @@ struct DashView: View {
     @State private var confirmReset = false
 
     // Tweak to taste. Redline for the TC88 is around 5500 rpm.
-    private let rpmMax = 6000.0
-    private let rpmWarn = 4800.0      // bar turns yellow from here
-    private let rpmRedline = 5500.0   // bar and number turn red and blink from here
+    private let rpmWarn = 4800.0      // arc and needle turn yellow from here
+    private let rpmRedline = 5500.0   // turn red and blink from here
 
     private var distFactor: Double { useMph ? 0.621371 : 1.0 }
     private var speedUnit: String { useMph ? "mph" : "km/h" }
@@ -45,16 +44,13 @@ struct DashView: View {
 
                 Spacer(minLength: 0)
 
-                VStack(spacing: 0) {
-                    Text(live ? String(format: "%.0f", t.speedKmh * distFactor) : "--")
-                        .font(.system(size: 150, weight: .bold, design: .rounded))
-                        .monospacedDigit()
-                        .minimumScaleFactor(0.4)
-                        .lineLimit(1)
-                    Text(speedUnit).font(.title3).foregroundColor(.gray)
-                }
-
-                rpmBlock(rpm: live ? Double(t.rpm) : 0, live: live)
+                TachGauge(rpm: Double(t.rpm),
+                          live: live,
+                          speedText: live ? String(format: "%.0f", t.speedKmh * distFactor) : "--",
+                          speedUnit: speedUnit,
+                          rpmWarn: rpmWarn,
+                          rpmRedline: rpmRedline)
+                    .frame(maxWidth: 420)
 
                 indicators(t, live: live)
 
@@ -90,47 +86,6 @@ struct DashView: View {
             if logger.isLogging {
                 Text("\(logger.rowCount) rows").font(.footnote).foregroundColor(.gray)
             }
-        }
-    }
-
-    private func rpmColor(_ rpm: Double) -> Color {
-        if rpm >= rpmRedline { return .red }
-        if rpm >= rpmWarn { return .yellow }
-        return .green
-    }
-
-    /// Big rpm number plus bar. Green normally, yellow approaching redline,
-    /// red and blinking at redline.
-    private func rpmBlock(rpm: Double, live: Bool) -> some View {
-        let atRedline = live && rpm >= rpmRedline
-        let color = live ? rpmColor(rpm) : Color.gray
-        return TimelineView(.periodic(from: .now, by: atRedline ? 0.15 : 1)) { ctx in
-            let on = !atRedline || Int(ctx.date.timeIntervalSinceReferenceDate / 0.15) % 2 == 0
-            VStack(spacing: 8) {
-                HStack(alignment: .firstTextBaseline, spacing: 8) {
-                    Text(live ? String(format: "%.0f", rpm) : "--")
-                        .font(.system(size: 84, weight: .bold, design: .rounded))
-                        .monospacedDigit()
-                        .foregroundColor(color)
-                    Text("RPM").font(.title3).foregroundColor(.gray)
-                }
-                GeometryReader { geo in
-                    let frac = min(max(rpm / rpmMax, 0), 1)
-                    ZStack(alignment: .leading) {
-                        RoundedRectangle(cornerRadius: 8).fill(Color.white.opacity(0.12))
-                        RoundedRectangle(cornerRadius: 8)
-                            .fill(color)
-                            .frame(width: geo.size.width * frac)
-                        // warn and redline ticks
-                        Rectangle().fill(Color.yellow.opacity(0.7)).frame(width: 2)
-                            .offset(x: geo.size.width * rpmWarn / rpmMax)
-                        Rectangle().fill(Color.red.opacity(0.9)).frame(width: 2)
-                            .offset(x: geo.size.width * rpmRedline / rpmMax)
-                    }
-                }
-                .frame(height: 32)
-            }
-            .opacity(on ? 1 : 0.3)
         }
     }
 
