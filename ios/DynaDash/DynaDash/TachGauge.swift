@@ -63,31 +63,33 @@ struct TachGauge: View {
                     .frame(width: r * 0.26, height: r * 0.26)
                     .position(c)
 
-                // rpm number
-                Text(live ? String(format: "%.0f", rpm) : "--")
-                    .font(.system(size: r * 0.19, weight: .bold, design: .rounded))
-                    .monospacedDigit()
-                    .foregroundColor(live ? zoneColor(rpm) : .gray)
-                    .opacity(on ? 1 : 0.3)
-                    .position(x: c.x, y: c.y + r * 0.30)
-                Text("RPM")
-                    .font(.system(size: r * 0.07, weight: .semibold))
-                    .foregroundColor(.gray)
-                    .position(x: c.x, y: c.y + r * 0.44)
+                // rpm number (small, under the hub)
+                HStack(alignment: .firstTextBaseline, spacing: 4) {
+                    Text(live ? String(format: "%.0f", rpm) : "--")
+                        .font(.system(size: r * 0.14, weight: .bold, design: .rounded))
+                        .monospacedDigit()
+                        .foregroundColor(live ? zoneColor(rpm) : .gray)
+                    Text("RPM")
+                        .font(.system(size: r * 0.06, weight: .semibold))
+                        .foregroundColor(.gray)
+                }
+                .opacity(on ? 1 : 0.3)
+                .position(x: c.x, y: c.y + r * 0.26)
 
-                // speed
-                Text(speedText)
-                    .font(.system(size: r * 0.40, weight: .bold, design: .rounded))
-                    .monospacedDigit()
-                    .minimumScaleFactor(0.5)
-                    .lineLimit(1)
-                    .foregroundColor(amber)
-                    .frame(width: r * 0.9)
-                    .position(x: c.x, y: c.y + r * 0.70)
-                Text(speedUnit.uppercased())
-                    .font(.system(size: r * 0.08, weight: .semibold))
-                    .foregroundColor(.gray)
-                    .position(x: c.x, y: c.y + r * 0.94)
+                // speed (the main number)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(speedText)
+                        .font(.system(size: r * 0.62, weight: .bold, design: .rounded))
+                        .monospacedDigit()
+                        .minimumScaleFactor(0.5)
+                        .lineLimit(1)
+                        .foregroundColor(amber)
+                    Text(speedUnit.uppercased())
+                        .font(.system(size: r * 0.10, weight: .semibold))
+                        .foregroundColor(.gray)
+                }
+                .frame(width: r * 1.7)
+                .position(x: c.x, y: c.y + r * 0.72)
             }
         }
     }
