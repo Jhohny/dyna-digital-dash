@@ -12,6 +12,7 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 
 | Path | What is in it |
 | --- | --- |
+| `docs/ble-protocol.md` | Bluetooth packet layout and control commands shared by the firmware and the app |
 | `docs/project-plan.md` | Full plan: connector pinouts, signal handling, parts list, build phases, safety notes |
 | `docs/decisions.md` | Running log of decisions, parts choices and open questions |
 | `docs/wiring-diagram.png` / `.svg` | Block diagram of everything being connected (SVG is the editable source) |
@@ -20,7 +21,8 @@ check engine status to a phone over Bluetooth Low Energy. The phone is the dash.
 | `docs/stock-connector-20-pinout.png` / `.svg` | The same pinout for the stock bike: what the original console did with each wire |
 | `docs/stock-circuit-schematic.png` / `.svg` | The stock circuit: what the original console was wired to, with no new unit |
 | `photos/connectors/` | Photos of the console connector on the bike |
-| `firmware/` | ESP32 sketches (empty so far) |
+| `firmware/` | ESP32 PlatformIO project: reads the bike signals, keeps odometer and trip, streams data over BLE (demo mode included). See `firmware/README.md` |
+| `ios/` | SwiftUI iPhone app (proof of concept): connects over BLE, shows the dash, logs rides to CSV. See `ios/README.md` |
 
 ## Status
 
