@@ -6,6 +6,7 @@ struct DashView: View {
     @EnvironmentObject var location: LocationProvider
 
     @AppStorage("useMph") private var useMph = false
+    @AppStorage("simulate") private var simulate = false
     @State private var confirmReset = false
 
     // Tweak to taste. Redline for the TC88 is around 5500 rpm.
@@ -19,11 +20,14 @@ struct DashView: View {
     var body: some View {
         // Re-evaluated every second so "no data" shows up even when packets stop.
         TimelineView(.periodic(from: .now, by: 1)) { ctx in
-            let live = ble.status == .connected
+            let live = (ble.isSimulating || ble.status == .connected)
                 && (ble.lastPacket.map { ctx.date.timeIntervalSince($0) < 2 } ?? false)
             content(live: live)
         }
-        .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
+        .onAppear {
+            UIApplication.shared.isIdleTimerDisabled = true
+            if simulate { ble.setSimulating(true) }
+        }
         .onDisappear { UIApplication.shared.isIdleTimerDisabled = false }
         .confirmationDialog("Reset trip to zero?", isPresented: $confirmReset, titleVisibility: .visible) {
             Button("Reset trip", role: .destructive) { ble.resetTrip() }
@@ -73,12 +77,19 @@ struct DashView: View {
     private func statusLine(live: Bool, demo: Bool) -> some View {
         HStack {
             Circle().fill(live ? Color.green : Color.red).frame(width: 10, height: 10)
-            Text(live ? "Connected" : (ble.status == .connected ? "No data" : ble.status.rawValue))
-                .font(.footnote).foregroundColor(.gray)
-            if demo && live {
-                Text("DEMO DATA").font(.footnote.bold()).foregroundColor(.yellow)
+            if ble.isSimulating {
+                Text("Simulated data on this phone").font(.footnote.bold()).foregroundColor(.yellow)
+            } else {
+                Text(live ? "Connected" : (ble.status == .connected ? "No data" : ble.status.rawValue))
+                    .font(.footnote).foregroundColor(.gray)
+                if demo && live {
+                    Text("DEMO DATA").font(.footnote.bold()).foregroundColor(.yellow)
+                }
             }
             Spacer()
+            if logger.isLogging {
+                Text("\(logger.rowCount) rows").font(.footnote).foregroundColor(.gray)
+            }
         }
     }
 
@@ -149,11 +160,23 @@ struct DashView: View {
             Button(useMph ? "mph" : "km/h") { useMph.toggle() }
                 .buttonStyle(.bordered)
 
-            Spacer()
-
-            if logger.isLogging {
-                Text("\(logger.rowCount) rows").font(.caption).foregroundColor(.gray)
+            Button("Sim") {
+                simulate.toggle()
+                ble.setSimulating(simulate)
             }
+            .buttonStyle(.bordered)
+            .tint(ble.isSimulating ? .yellow : nil)
         }
+    }
+}
+
+struct DashView_Previews: PreviewProvider {
+    static var previews: some View {
+        let ble = BLEManager()
+        ble.setSimulating(true)
+        return DashView()
+            .environmentObject(ble)
+            .environmentObject(DashLogger())
+            .environmentObject(LocationProvider())
     }
 }
